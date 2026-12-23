@@ -1,0 +1,37 @@
+{
+  "mode": "dryrun",
+  "monitorWallet": "PASTE_ONE_SOLANA_SMARTWALLET_ADDRESS_HERE",
+  "minSolDeployPerToken": 0.05,
+  "minSolOpen": 0.10,
+  "gasReserve": 0.03,
+  "cooldownHours": 24,
+  "maxPositions": 3,
+  "maxTotalExposureSol": 0,
+  "dailyLossLimitSol": 0.1,
+  "slippageBps": 500,
+  "sellSlippageBps": 1000,
+  "priorityFeeLamports": 200000,
+  "jitoTipLamports": 0,
+  "screening": {
+    "minTokenAgeMinutes": 5,
+    "maxTokenAgeHours": 24,
+    "minSmartwalletBuys": 2,
+    "smartwalletBuyWindowMinutes": 60,
+    "minLiquidityUsd": 15000,
+    "minMarketCapUsd": 0,
+    "maxMarketCapUsd": 0,
+    "minTargetBuySol": 0,
+    "maxTargetBuySol": 0,
+    "requireMintAuthorityRevoked": true,
+    "requireFreezeAuthorityRevoked": true,
+    "maxTopHolderPercent": 0
+  },
+  "exit": {
+    "pollSeconds": 10,
+    "stopLossPercent": 30,
+    "trailingActivatePercent": 20,
+    "trailingStopPercent": 25,
+    "timeStopMinutes": 30,
+    "minLiquidityUsd": 0
+  }
+}

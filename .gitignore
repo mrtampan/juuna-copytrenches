@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# secrets & data lokal (jangan ikut ter-upload)
+.env
+state.json
+state.json.tmp
+journal.json
+journal.json.tmp
+journal.jsonl
+journal.jsonl.tmp
+history.json
+history.json.tmp
+history.jsonl
+history.jsonl.tmp
+logs/
+user-config.json
+
+# artefak
+*.log
+.DS_Store

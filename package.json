@@ -1,0 +1,22 @@
+{
+  "name": "juuna-copytrenches",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Single-wallet Solana trenches copytrade bot with risk caps, independent exit rules, explicit Jupiter swap params and dryrun/live mode",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "pm2:start": "pm2 start ecosystem.config.cjs",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.95.0",
+    "bs58": "^5.0.0",
+    "dotenv": "^17.3.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
